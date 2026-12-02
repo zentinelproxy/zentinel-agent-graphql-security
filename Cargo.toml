@@ -1,6 +1,6 @@
 [package]
 name = "zentinel-agent-graphql-security"
-version = "0.6.0"
+version = "0.6.1"
 edition = "2021"
 authors = ["Raskell <hello@raskell.io>"]
 description = "GraphQL security agent for Zentinel proxy - query depth, complexity, and introspection control"
@@ -13,7 +13,7 @@ readme = "README.md"
 [dependencies]
 # Zentinel SDK and Protocol
 zentinel-agent-sdk = "0.3"
-zentinel-agent-protocol = "0.6"
+zentinel-agent-protocol = "0.6.69"
 
 # Async runtime
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "sync", "time"] }
