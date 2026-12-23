@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-graphql-security-banner-on-dark.svg">
-      <img alt="Zentinel GraphQL security agent" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-graphql-security-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-graphql-security-dark.webp">
+      <img alt="Zentinel GraphQL security agent: Limits what a query may cost." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-graphql-security-light.webp">
     </picture>
   </a>
 </p>
